@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ezekiel Oga | Data Analytics Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<script src="../outputs/dashboard.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="nav wrap"><a class="brand" href="#top"><span>EO</span> Ezekiel Oga</a><nav aria-label="Main navigation"><a href="#project">Project</a><a href="#dashboard">Dashboard</a><a href="#services">Services</a></nav></header>
+<main id="top">
+<section class="hero wrap">
+<div><p class="eyebrow">DATA ANALYTICS PORTFOLIO</p><h1>Retail analytics<br>for better <em>decisions.</em></h1><p class="intro">Ezekiel Oga’s portfolio of reproducible analytics, from transaction data to forecasts and management reports.</p><a class="button" href="#dashboard">Explore the dashboard ↓</a></div>
+<div class="hero-panel"><p class="eyebrow">FEATURED PROJECT</p><h2>Intelligent Retail<br>Business Analytics</h2><p>Sales forecasting, customer segmentation and unusual transaction review in one system.</p><p class="tag">Synthetic retail data · 2023–2025</p></div>
+</section>
+<section id="project" class="wrap section">
+<p class="eyebrow">CASE STUDY</p><h2>From retail transactions to a weekly review</h2>
+<p class="intro">A retail operations team needs to plan for demand, understand customer buying patterns and review unusual sales. This project uses three years of simulated transactions to demonstrate that workflow.</p>
+<div class="grid three"><article><h3>Reliable data</h3><p>Seeded CSV generation, validation and a SQLite warehouse with reusable SQL views.</p></article><article><h3>Measured models</h3><p>Chronological forecasting backtests, held-out anomaly evaluation and RFM segmentation.</p></article><article><h3>Management tools</h3><p>Channel-level reporting, a sales scenario calculator and an automated executive brief.</p></article></div>
+<a href="../docs/case-study.md">Read the case study ↗</a> <a href="../outputs/executive_report.md">Open the executive brief ↗</a>
+</section>
+<section id="dashboard" class="wrap section">
+<p class="eyebrow">INTERACTIVE DEMO</p><h2>Retail performance dashboard</h2><p class="intro">Synthetic demonstration. All financial amounts are in USD.</p>
+<p id="status" role="status">Loading dashboard data…</p>
+<div class="filters"><label>Channel <select id="channel"><option value="All">All channels</option><option>Store</option><option>Online</option></select></label><label>Period <select id="period"><option value="All">2023–2025</option><option>2025</option><option>2024</option><option>2023</option></select></label></div>
+<div class="grid three" id="kpis"></div>
+<div class="grid two"><article><h3>Monthly net revenue</h3><canvas id="sales" aria-label="Monthly revenue chart" role="img"></canvas><details><summary>Monthly values</summary><div id="monthly"></div></details></article>
+<article><h3>28-day revenue outlook</h3><p id="forecast-note"></p><canvas id="forecast" aria-label="Daily revenue forecast chart" role="img"></canvas><a href="../outputs/forecast.csv" download>Download daily forecast and bounds</a></article></div>
+<div class="grid two"><article><h3>Sales scenario calculator</h3><p>Applies volume and unit-cost changes to the selected channel and period.</p>
+<label>Volume change <output id="volume-value">0%</output><input type="range" id="volume" min="-30" max="40" value="0"></label>
+<label>Unit cost change <output id="cost-value">0%</output><input type="range" id="cost" min="-20" max="30" value="0"></label><p id="scenario" aria-live="polite"></p></article>
+<article><h3>Customer segments</h3><p>All channels and years. Segment profiles show medians.</p><div id="segments"></div></article></div>
+<article><h3>Unusual transaction review</h3><p id="alert-note"></p><div id="alerts"></div><a href="../outputs/alerts.csv" download>Download all flagged orders</a></article>
+</section>
+<section id="services" class="wrap section"><p class="eyebrow">CONSULTING SERVICES</p><h2>Analytics support for growing businesses</h2>
+<div class="grid three"><article><h3>Analytics audit</h3><p>KPI definitions, data quality review and a prioritized action list.</p></article><article><h3>Reporting system</h3><p>Repeatable data intake, a SQL reporting layer, dashboards and a handover.</p></article><article><h3>Predictive analytics pilot</h3><p>A baseline, validated prototype and a recommendation on whether to proceed.</p></article></div>
+<a href="../docs/services.md">View package scope and acceptance criteria ↗</a>
+</section>
+</main>
+<footer class="wrap">Ezekiel Oga · Data Analytics Portfolio</footer>
+</body></html>

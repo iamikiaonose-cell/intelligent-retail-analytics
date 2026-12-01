@@ -1,0 +1,45 @@
+{
+  "model_mae": 683.8525538518713,
+  "baseline_mae": 830.425,
+  "selected": "Gradient boosting",
+  "evaluation_days": 84,
+  "forecast_folds": [
+    {
+      "start": "2025-10-09",
+      "end": "2025-11-05",
+      "model_mae": 623.2572142735783,
+      "baseline_mae": 588.0803571428571
+    },
+    {
+      "start": "2025-11-06",
+      "end": "2025-12-03",
+      "model_mae": 543.5263429516707,
+      "baseline_mae": 894.0285714285714
+    },
+    {
+      "start": "2025-12-04",
+      "end": "2025-12-31",
+      "model_mae": 884.774104330365,
+      "baseline_mae": 1009.1660714285714
+    }
+  ],
+  "orders": 48786,
+  "revenue": 3288309.45,
+  "gross_profit": 1061723.45,
+  "alert_count": 66,
+  "anomaly_precision": 1.0,
+  "anomaly_recall": 0.9565217391304348,
+  "anomaly_test_orders": 5397,
+  "anomaly_test_positives": 69,
+  "silhouette": 0.34382015158023616,
+  "statistics": {
+    "weekly_pairs": 156,
+    "weekend_difference": 800.3663141025642,
+    "block_bootstrap_95_ci": [
+      693.309670673077,
+      888.727749198718
+    ],
+    "paired_t_p_value_exploratory": 1.430205425969477e-37,
+    "weekly_average_revenue": 3006.2437763713083
+  }
+}
