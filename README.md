@@ -1,6 +1,9 @@
 # Intelligent Retail Business Analytics System
 
 **Ezekiel Oga · Project 1 · Synthetic portfolio demonstration**
+[Open the live retail analytics dashboard](https://iamikiaonose-cell.github.io/intelligent-retail-analytics/site/#dashboard)
+
+**Try the demo:** Select **Online** and **2023–2025** to see 20,887 orders and $1.42 million in net revenue from the synthetic dataset.
 
 An end-to-end retail analytics project with a static portfolio website, interactive dashboard, SQLite warehouse, forecasting, anomaly detection, customer segmentation and automated reporting. The included run contains 48,786 generated order lines, each representing one order.
 
