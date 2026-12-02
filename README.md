@@ -56,3 +56,12 @@ node tests/browser.cjs
 | [Consulting packages](docs/services.md) | Service scopes and acceptance criteria |
 
 The simulated history ends December 31, 2025. Its 28-day forecast starts January 1, 2026 and represents the next period relative to that simulated cutoff.
+
+## More portfolio projects
+
+**Customer Retention and Churn Analytics** — Built a Python churn model
+using 6,000 synthetic subscription records. On held-out data, the model
+identified 35 simulated cancellations among its top 100 ranked customers,
+compared with 31 using a least-active-first rule.
+
+[Live dashboard](https://iamikiaonose-cell.github.io/customer-retention-analytics/churn_dashboard.html) · [Source code](https://github.com/iamikiaonose-cell/customer-retention-analytics)
